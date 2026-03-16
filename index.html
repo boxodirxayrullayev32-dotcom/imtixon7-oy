@@ -1,0 +1,118 @@
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>    
+</head>
+<body class="bg-gray-200 text-black">
+
+<header class="py-5">
+    <div class="container mx-auto px-4">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-5 md:gap-0">
+            <img src="./images/Logo.png" alt="Logo" class="w-32 md:w-40">
+
+            <form id="form" class="flex flex-col sm:flex-row gap-3 justify-center items-center w-full md:w-auto my-5">
+                <input id="input" class="w-full sm:w-[400px] h-[36px] border-pink-700 pl-5 rounded" type="text" placeholder="Search for backpacks, electronics, jewelry..." autocomplete="off">
+                <select id="sort" class="p-2 border rounded-lg bg-black text-white w-full sm:w-[100px]">
+                    <option value="">Sort</option>
+                    <option value="az">A - Z</option>
+                    <option value="za">Z - A</option>
+                    <option value="price-desc">Narxi Past</option>
+                    <option value="price-asc">Narxi Baland</option>
+                </select>
+            </form>
+
+            <div class="flex gap-3 flex-wrap justify-center items-center">
+                <img src="./images/Button.png" class="w-10 h-10">
+                <img src="./images/User Profile.png" class="w-10 h-10">
+                <a href="./register.html">
+                    <button class="bg-red-500 text-black p-3 font-semibold rounded-2xl hover:bg-white transition duration-500">
+                        Registratsiya
+                    </button>
+                </a>
+            </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row justify-center items-center gap-2 mb-5 mt-5">
+            <button onclick="kun()" class="bg-orange-500 text-white px-3 py-1 rounded">
+                LightMode
+            </button>
+            <button onclick="tun()" class="bg-black text-white px-3 py-1 rounded">
+                DarkMode
+            </button>
+        </div>
+
+        <div id="clock" class="flex justify-center items-center gap-2 sm:gap-4 mb-5 text-3xl font-bold text-red-600 flex-wrap">
+            <div id="hours"></div>
+            <div>:</div>
+            <div id="minute"></div>
+            <div>:</div>
+            <div id="second"></div>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section>
+        <div class="container mx-auto px-4">
+            <div class="bg-[url('./images/hero.png')] bg-cover bg-center w-full h-[400px] sm:h-[500px] md:h-[600px] rounded-xl flex items-start">
+                <div class="p-5 sm:p-16 text-left">
+                    <h3 class="text-green-500 font-semibold text-lg pb-2">Spring Collection 2024</h3>
+                    <h1 class="text-3xl sm:text-5xl text-white font-bold pb-4">Redefine Your <br> Everyday Style</h1>
+                    <p class="text-white pb-4 text-sm sm:text-base">Curated selection of premium electronics, jewelry, and clothing for the modern minimalist.</p>
+                    <div class="flex flex-col sm:flex-row gap-3">
+                        <button class="bg-green-500 hover:bg-blue-400 transition duration-500 px-8 py-3 text-black font-semibold rounded-2xl">Shop Collection</button>
+                        <button class="px-8 py-3 rounded-full border border-white/30 bg-white/10 backdrop-blur-md text-white font-semibold transition hover:bg-white/20">View Lookbook</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12 mt-5">
+                <button class="bg-green-500 w-full sm:w-[142px] h-[46px] font-semibold rounded-3xl hover:bg-red-500 transition duration-500">
+                    All Products
+                </button>
+            </div>
+        </div>
+    </section>
+</main>
+
+<ul id="list" class="flex flex-wrap justify-center gap-5 mx-auto px-4"></ul>
+
+<footer class="footer sm:footer-horizontal bg-slate-100 text-neutral-content p-10 mt-3 text-gray-500">
+    <div class="text-center sm:text-left">
+        <img src="./images/Logo.png" class="mx-auto sm:mx-0 mb-2" alt="">
+        <p>The premier destination for minimalist <br> living. Quality products, fairly priced, <br>designed for life.</p>
+    </div>
+    <nav class="text-center sm:text-left">
+        <h6 class="footer-title">Services</h6>
+        <a class="link link-hover">Branding</a>
+        <a class="link link-hover">Design</a>
+        <a class="link link-hover">Marketing</a>
+        <a class="link link-hover">Advertisement</a>
+    </nav>
+    <nav class="text-center sm:text-left">
+        <h6 class="footer-title">Company</h6>
+        <a class="link link-hover">About us</a>
+        <a class="link link-hover">Contact</a>
+        <a class="link link-hover">Jobs</a>
+        <a class="link link-hover">Press kit</a>
+    </nav>
+    <nav class="text-center sm:text-left">
+        <h6 class="footer-title">Legal</h6>
+        <a class="link link-hover">Terms of use</a>
+        <a class="link link-hover">Privacy policy</a>
+        <a class="link link-hover">Cookie policy</a>
+    </nav>
+</footer>
+
+<script src="./main.js"></script>
+</body>
+</html>
